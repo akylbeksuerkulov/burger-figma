@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ultra&display=swap');
+
+p,span,ul,li,button {
+  font-family: DM Sans;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: Ultra;
+
+}
+.work img {
+    height: 650px;
+    width: 500px;
+    margin-left: 650px;
+}
+.work text{
+    margin-top: 700px;
+}
+.work{
+    display: flex;
+}
+.work text ul {
+    list-style: none;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+

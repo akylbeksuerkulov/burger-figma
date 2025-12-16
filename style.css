@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ultra&display=swap');
+
+p,span,ul,li,button {
+  font-family: DM Sans;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: Ultra;
+}
+
+
+.wrapper {
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.container {
+
+}
+header {
+  display: flex;
+  height: 89px;
+  align-items: center;
+  justify-content: space-around;
+}
+header ul {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  list-style: none;
+}
+header button {
+   width: 138px;
+   height: 49px;
+   background-color: black;
+   border: none;
+   font-size: 16px;
+   font-weight: 400;
+   color: white;
+   border-radius: 5px;
+}
+.banner {
+  height: 791px;
+  display: flex;
+  align-items: center;
+}
+.banner h1 {
+   font-size: 72px;
+   font-weight: 400;
+}
+.text {
+    background-color: #E7d4be70;
+    width: 725px;
+    height: 791px;
+    position: relative;
+}
+#text {
+    width: 133px;
+   height: 276px;
+   position: absolute;
+   top: 0;
+   left: 0;
+}
+.banner img {
+  width: 715px;
+  height: 791px;
+}
+.fresh {
+    margin-top: 100px;
+    margin-left: 150px;
+}
+
+.bread1{
+  gap:30px;
+  align-items:center;
+}
+
+.image-bread1 img{
+  width:250px;
+  height: 250px;
+  border-radius:15px;
+}
+
+.text-bread1 h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.text-bread1 p{
+  color:#555;
+  margin-bottom:15px;
+}
+.text-bread1 ul li{
+  margin-bottom:5px;
+  list-style: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+}
+
+.features {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 50px 0;
+}
+
+.title {
+    font-size: 45px;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+.feature-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.feature {
+    width: 30%;
+    padding: 20px;
+}
+
+.feature h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.feature p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.icon {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+.yellow {
+    background: #f4c04d;
+    border-radius: 8px;
+    padding-bottom: 30px;
+}
+

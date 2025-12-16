@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ultra&display=swap');
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+.reviews {
+    padding: 50px;
+    text-align: center;
+}
+
+.title {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+.reviews-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.review {
+    width: 260px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.review img.avatar {
+    margin-top: 15px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.stars {
+    font-size: 20px;
+    color: gold;
+}
+
+.stars.dark {
+    color: #8b5e00;
+}
+
+.highlight {
+    background: #f3b344;
+    color: black;
+}
+
+.review h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.review p {
+    font-size: 14px;
+    color: #555;
+}
+
